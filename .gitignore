@@ -1,0 +1,5 @@
+VAULT.DAT
+stdout.txt
+stderr.txt
+__pycache__/
+*.pyc
