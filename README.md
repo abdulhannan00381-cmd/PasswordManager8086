@@ -41,7 +41,7 @@ Upload `D4_Password_Manager_8086.zip` through the Colab Files panel. Run the fol
 !python3 verify_idle.py
 ```
 
-Use a local DOSBox window for the live keyboard-driven demo. `Claude_Code_Prompt.md` is ready to paste into Claude Code if that is your coding environment.
+Use a local DOSBox window for the live keyboard-driven demo.
 
 ## Classroom demo
 

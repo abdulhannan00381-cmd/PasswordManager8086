@@ -3,3 +3,4 @@ stdout.txt
 stderr.txt
 __pycache__/
 *.pyc
+Claude_Code_Prompt.md
